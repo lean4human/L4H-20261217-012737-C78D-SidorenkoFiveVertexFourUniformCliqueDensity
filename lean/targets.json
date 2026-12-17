@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012737-C78D-SidorenkoFiveVertexFourUniformCliqueDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "81f89ec835551043e3e264beee197991d3a3300cdc6bb0c9ed5f8dc8a16d31a9",
+      "source": {
+        "revision": "ca854732f9021bd50a56e85092f2d994d12867a2",
+        "path": "README.md",
+        "sha256": "bf796e082d26332a554b08bb76fe902440096a9db34c19ae50aa678184129137",
+        "authors": [
+          "Alexander Sidorenko"
+        ],
+        "locator": "Keevash, Hypergraph Turán Problems, Section 9, manuscript p. 26, sentence attributing equality to Sidorenko after the Giraud construction.",
+        "prior_credit": "Giraud gave the construction yielding the lower bound. Sidorenko conjectured equality, as recorded by Keevash. Bruno Mérola Corrêa reports an upper bound in the accompanying certificate package."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $K_5^{(4)}$ be the complete four-uniform hypergraph on $5$ vertices. Let $\\operatorname{ex}_4(n,K_5^{(4)})$ be the maximum edge count among four-uniform hypergraphs on $n$ vertices containing no copy of $K_5^{(4)}$. Does Sidorenko’s conjectured equality hold?\n\n$$\\lim_{n\\to\\infty}\\frac{\\operatorname{ex}_4(n,K_5^{(4)})}{\\binom{n}{4}}=\\frac{11}{16}$$",
+          "title": "Sidorenko’s density conjecture for the five-vertex complete four-uniform hypergraph",
+          "value": "The target tests whether the construction achieves the maximum limiting density when the smallest four-uniform clique is forbidden."
+        },
+        "zh": {
+          "statement": "设 $K_5^{(4)}$ 为 $5$ 点完全 $4$ 均匀超图。记 $\\operatorname{ex}_4(n,K_5^{(4)})$ 为 $n$ 个顶点上不含 $K_5^{(4)}$ 的 $4$ 均匀超图的最大边数。Sidorenko 猜测的等式是否成立？\n\n$$\\lim_{n\\to\\infty}\\frac{\\operatorname{ex}_4(n,K_5^{(4)})}{\\binom{n}{4}}=\\frac{11}{16}$$",
+          "title": "Sidorenko 关于五点完全四均匀超图的密度猜想",
+          "value": "本题检验禁止最小四均匀完全超图时，Giraud 构造能否达到最大极限边密度。"
+        }
+      }
+    }
+  }
 }
